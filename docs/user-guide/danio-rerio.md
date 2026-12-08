@@ -4,6 +4,42 @@ This example demonstrates the portability of MTD Explorer to an independent host
 
 See the [example datasets overview](example-datasets.md) and the [comparative case study](example-dataset.md) for the complementary analysis design.
 
+## Biological context
+
+[*Danio rerio*](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=7955),
+commonly known as zebrafish, is a freshwater vertebrate widely used as a
+model organism in genetics, developmental biology, immunology, and
+host–microbe interaction research.
+
+Its extensive genomic and transcriptomic resources make it a suitable
+host for demonstrating the portability of MTD Explorer across species
+and its ability to operate in a contrast-free exploratory analysis design.
+
+<figure style="margin:1.5rem auto; text-align:center; max-width:650px;">
+  <img
+    src="../../assets/images/example-dataset/danio-rerio/zebrafish.jpg"
+    alt="Lateral view of an adult zebrafish, Danio rerio"
+    style="width:100%; max-height:380px; object-fit:contain; border-radius:0.4rem;"
+  >
+  <figcaption style="margin-top:0.7rem; font-size:0.88em;">
+    <strong><em>Danio rerio</em> (zebrafish)</strong><br>
+    Lateral view showing the characteristic longitudinal pigmentation
+    pattern of the species.<br>
+    Source: Ffish.asia (2017),
+    <a href="https://commons.wikimedia.org/wiki/File:Zebradanio-P1219668_(cropped).jpg">
+      Wikimedia Commons (cropped version)
+    </a>.
+    <a href="https://creativecommons.org/licenses/by/4.0/">
+      CC BY 4.0
+    </a>.
+  </figcaption>
+</figure>
+
+<p style="font-size:0.82em; margin-top:-0.5rem;">
+  This photograph provides independent biological context and does not
+  depict specimens from BioProject PRJNA1005695.
+</p>
+
 ## Dataset and sample selection
 
 | Attribute | Value |
